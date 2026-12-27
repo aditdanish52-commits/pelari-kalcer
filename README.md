@@ -31,8 +31,9 @@ louder as he jogs closer and fades away by about 30 blocks. Vanilla music pauses
 
 > **The song is not in this repository.** It belongs to Mister Kardus and is not ours to redistribute, so the
 > mod here ships without it: everything else works, he just jogs in silence. To hear it in your own game,
-> get the song yourself, convert it to Ogg Vorbis (for example `ffmpeg -i song.mp3 -ac 1 -c:a libvorbis
+> get the song yourself, convert it to Ogg Vorbis (for example `ffmpeg -i song.mp3 -vn -ac 1 -c:a libvorbis
 > theme.ogg`) and put it at `src/main/resources/assets/pelarikalcer/sounds/theme.ogg` before you build.
+> Keep `-vn`: it drops the mp3's cover image, which Minecraft cannot decode (the song would stay silent).
 > That file is listed in `.gitignore`, so it will not be committed by accident.
 
 The joints show in everything he does: a crouched sprint start, wiping his forehead with the towel, a

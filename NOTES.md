@@ -51,3 +51,9 @@ butt sizes 1 to 5 with jiggle, song with music suppressed.
 ## 1.1.1
 - Mod list logo (`pelarikalcer_logo.png`, from an in-game portrait), homepage and issue tracker links in
   `neoforge.mods.toml`. No gameplay changes. Upload kit for Modrinth/CurseForge built in `dist/upload-kit/`.
+
+## 1.1.2
+- Fixed the theme song never playing: `theme.ogg` had been converted with the mp3's cover art as a Theora video
+  stream ahead of the audio, and Minecraft's Ogg decoder plays nothing from such a file. Re-encoded audio only
+  (`ffmpeg -i song.mp3 -map 0:a:0 -vn -ac 1 -c:a libvorbis -q:a 5 theme.ogg`). Checked through the dev client's
+  OpenAL wave-file output: silent with the old file, the song (spectrum match 1.00) with the new one.
