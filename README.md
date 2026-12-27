@@ -29,6 +29,12 @@ While he is around you hear **"Panggil Aku Pelari Kalcer" by Mister Kardus**. It
 louder as he jogs closer and fades away by about 30 blocks. Vanilla music pauses while it plays. It uses the
 *Jukebox/Note Blocks* volume slider.
 
+> **The song is not in this repository.** It belongs to Mister Kardus and is not ours to redistribute, so the
+> mod here ships without it: everything else works, he just jogs in silence. To hear it in your own game,
+> get the song yourself, convert it to Ogg Vorbis (for example `ffmpeg -i song.mp3 -ac 1 -c:a libvorbis
+> theme.ogg`) and put it at `src/main/resources/assets/pelarikalcer/sounds/theme.ogg` before you build.
+> That file is listed in `.gitignore`, so it will not be committed by accident.
+
 The joints show in everything he does: a crouched sprint start, wiping his forehead with the towel, a
 double-biceps flex, a palms-up shrug, a wave from the elbow, landing his victory hops on bent knees, and
 bending over with his hands on his knees after he loses.
@@ -106,7 +112,8 @@ English and Bahasa Indonesia. The runner always speaks his own Jaksel mix.
 
 - **Song:** "Panggil Aku Pelari Kalcer" by **Mister Kardus** (YouTube). Used with credit, for private,
   non-commercial play only. All rights to the song belong to its creator. The song is credited in game in the
-  dialogue screen, the sound subtitle and the mod list.
+  dialogue screen, the sound subtitle and the mod list. The audio file itself is not included here (see
+  *His song*).
 - Runner skin: from the skin the mod's owner supplied.
 - Everything else (model, towel, medal, animations, textures, sound effects) is made in code in this
   repository (`tools/`).

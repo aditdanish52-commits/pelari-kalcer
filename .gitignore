@@ -4,3 +4,7 @@ run/
 dist/
 *.class
 __pycache__/
+
+# the song is not ours to share: add it locally, never commit it
+src/main/resources/assets/pelarikalcer/sounds/theme.ogg
+reference/*.mp3
