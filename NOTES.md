@@ -47,3 +47,7 @@ butt sizes 1 to 5 with jiggle, song with music suppressed.
 - `tools/video/render_reels.py` makes the vertical 9:16 (1080x1920) Reels/Shorts cut with the same timing and
   soundtrack (`dist/pelari-kalcer-showcase-reels.mp4`): crop shots follow the subject, dialogue and HUD shots
   show a 4:3 window over a blurred background, and text keeps clear of the Reels UI zones.
+
+## 1.1.1
+- Mod list logo (`pelarikalcer_logo.png`, from an in-game portrait), homepage and issue tracker links in
+  `neoforge.mods.toml`. No gameplay changes. Upload kit for Modrinth/CurseForge built in `dist/upload-kit/`.
