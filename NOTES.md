@@ -1,0 +1,34 @@
+# Pelari Kalcer: working notes
+
+## Layout
+- `PelariKalcer` registers everything; `Config` is a server config.
+- `entity/Runner`: states JOG, IDLE, TALK, COUNTDOWN, RACE, WIN, LOSE (synced). Butt size, bubble and state are
+  synced entity data. `entity/Race` runs one race per player (plan, countdown, running, fouls, finish).
+- `data/Gag`: player attachment (butt size, wins, losses, best time, medal worn). Synced to the player and trackers.
+- `data/Lines`: every bubble and dialogue line key, with a gesture per line.
+- `network/PkNet`: Talk (opens the dialogue), Choice (accept/decline), Race (HUD state).
+- Client: `RunnerModel` (PlayerModel + separate towel layer whose ends are aimed at the hands), `RunnerPose`
+  (all poses, blended by `RunnerAnim`), `BokongLayer` + `Jiggle` (on every humanoid), `MedalLayer`,
+  `RunnerSong`, `DialogueScreen`, `RaceClient` (HUD and the finish beam).
+
+## Things worth knowing
+- Mob ground speed goes with the square of the speed modifier. Attribute 0.3; jog 0.94, race 1.18 with rubber
+  band 1.10 to 1.27 (a player sprints at about 5.6 m/s).
+- The finish beam is drawn with fog switched off and both windings, or it vanishes past render distance.
+- Speech bubble background sits at negative z, text at 0.
+- After a rematch he can be at the old finish line: the countdown waits ("Stand in the ring...") until both are
+  at the start, and teleports him there after 15 s if he can't path.
+- Dialogue and after-race talk work up to 160 blocks (he may be far away when a race ends).
+- The song is `sounds/theme.ogg`, a mono stream with attenuation 32. Source: `reference/`.
+
+## Assets
+`tools/gen_skin.py` (skin from the reference screenshot), `gen_assets.py` (towel, medal, item sprites and models),
+`gen_sounds.py` (effects and sounds.json), `gen_lang.py` (en_us and id_id).
+
+## Testing
+Superflat test world with simulation distance 10. Tested in game: spawning by day, leaving at night, jog/idle/
+greet, dialogue, race win and loss, speed-potion foul, rematch with the waiting start, medal award and wearing,
+butt sizes 1 to 5 with jiggle, song with music suppressed.
+
+## Versions
+- 1.0.0: first release.

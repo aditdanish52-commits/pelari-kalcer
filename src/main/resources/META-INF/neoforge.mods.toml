@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="${mod_license}"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+authors="aditdanish52-commits"
+credits="Song: 'Panggil Aku Pelari Kalcer' by Mister Kardus (YouTube), used with credit, not for profit."
+description='''
+A trendy runner jogs through your world with his towel and his song. Talk to him and he'll challenge you to a race.
+Lose and your butt gets bigger. Win and you earn the Kalcer Medal.
+'''
+
+[[dependencies.${mod_id}]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.${mod_id}]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.21.2)"
+ordering="NONE"
+side="BOTH"

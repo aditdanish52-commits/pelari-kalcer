@@ -1,0 +1,26 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "pelarikalcer:item/kalcer_medal_1"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "pelarikalcer:tier": 0.5
+      },
+      "model": "pelarikalcer:item/kalcer_medal_2"
+    },
+    {
+      "predicate": {
+        "pelarikalcer:tier": 0.75
+      },
+      "model": "pelarikalcer:item/kalcer_medal_3"
+    },
+    {
+      "predicate": {
+        "pelarikalcer:tier": 1.0
+      },
+      "model": "pelarikalcer:item/kalcer_medal_4"
+    }
+  ]
+}

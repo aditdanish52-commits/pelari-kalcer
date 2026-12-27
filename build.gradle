@@ -1,0 +1,45 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.151'
+}
+
+version = mod_version
+group = mod_group_id
+base { archivesName = 'pelari-kalcer-' + minecraft_version }
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+neoForge {
+    version = project.neo_version
+    runs {
+        client {
+            client()
+        }
+        // Dev only: a client that joins the local test server straight away.
+        clientTest {
+            client()
+            programArguments.addAll('--quickPlayMultiplayer', 'localhost:25565', '--username', 'Hero', '--width', '1280', '--height', '720')
+        }
+        server {
+            server()
+            programArgument '--nogui'
+        }
+        configureEach {
+            logLevel = org.slf4j.event.Level.INFO
+        }
+    }
+    mods {
+        "${mod_id}" {
+            sourceSet(sourceSets.main)
+        }
+    }
+}
+
+tasks.withType(ProcessResources).configureEach {
+    var props = [minecraft_version: minecraft_version, neo_version: neo_version, mod_id: mod_id,
+                 mod_name: mod_name, mod_license: mod_license, mod_version: mod_version]
+    inputs.properties props
+    filesMatching(['META-INF/neoforge.mods.toml']) { expand props }
+}
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }

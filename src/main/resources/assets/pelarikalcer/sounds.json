@@ -1,0 +1,84 @@
+{
+  "theme": {
+    "sounds": [
+      {
+        "name": "pelarikalcer:theme",
+        "stream": true,
+        "attenuation_distance": 32
+      }
+    ],
+    "subtitle": "subtitles.pelarikalcer.theme"
+  },
+  "blip": {
+    "sounds": [
+      {
+        "name": "pelarikalcer:blip"
+      }
+    ],
+    "subtitle": "subtitles.pelarikalcer.blip"
+  },
+  "beep": {
+    "sounds": [
+      {
+        "name": "pelarikalcer:beep"
+      }
+    ],
+    "subtitle": "subtitles.pelarikalcer.beep"
+  },
+  "go": {
+    "sounds": [
+      {
+        "name": "pelarikalcer:go"
+      }
+    ],
+    "subtitle": "subtitles.pelarikalcer.go"
+  },
+  "boing": {
+    "sounds": [
+      {
+        "name": "pelarikalcer:boing"
+      }
+    ],
+    "subtitle": "subtitles.pelarikalcer.boing"
+  },
+  "win": {
+    "sounds": [
+      {
+        "name": "pelarikalcer:win"
+      }
+    ],
+    "subtitle": "subtitles.pelarikalcer.win"
+  },
+  "lose": {
+    "sounds": [
+      {
+        "name": "pelarikalcer:lose"
+      }
+    ],
+    "subtitle": "subtitles.pelarikalcer.lose"
+  },
+  "medal": {
+    "sounds": [
+      {
+        "name": "pelarikalcer:medal"
+      }
+    ],
+    "subtitle": "subtitles.pelarikalcer.medal"
+  },
+  "foul": {
+    "sounds": [
+      {
+        "name": "pelarikalcer:foul"
+      }
+    ],
+    "subtitle": "subtitles.pelarikalcer.foul"
+  },
+  "grow": {
+    "sounds": [
+      {
+        "name": "pelarikalcer:grow"
+      }
+    ],
+    "subtitle": "subtitles.pelarikalcer.grow"
+  }
+}
