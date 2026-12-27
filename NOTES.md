@@ -36,3 +36,11 @@ butt sizes 1 to 5 with jiggle, song with music suppressed.
 - 1.0.0: first release.
 - 1.1.0: elbows and knees; every pose redone with them (run cycle with knee fold, crouched start, new gestures).
   After a race he stays put for 3.5 s (hands on knees, or celebrating) before walking over.
+
+## Showcase video (dist/pelari-kalcer-showcase.mp4)
+60 s, 1280x720, 30 fps, Indonesian captions, no voiceover, styled as a mock sports broadcast ("KSN").
+- `tools/video/mix.py` builds the soundtrack: the song (credited on screen) only in the opening (1.2–12.7 s)
+  and the closing (51.8–60 s); the middle is synthesized music (lofi groove, 172 bpm race track, oom-pah gag
+  tune) plus the mod's own sound effects placed on the action.
+- `tools/video/render.py` cuts the recorded clips (x11grab of the dev client, kept out of git), adds zooms,
+  lower thirds, titles and the towel-stripe wipes, and encodes with ffmpeg. Both read from one clip folder (`V`).
