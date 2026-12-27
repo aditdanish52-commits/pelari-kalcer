@@ -91,6 +91,18 @@ def main():
     side(16, 52, 4, 12, 8, 7, 20, True)
     side(24, 52, 4, 12, 11, 4, 20, False)
     fill(20, 48, 4, 4, F[9, 20]); fill(24, 48, 4, 4, F[9, 31])
+    # ---- jointed limbs: the runner's arms and legs are two boxes each, a 6-high upper half on the limb's own
+    # texture and a 7-high lower half (1 px tucked into the joint) laid out in the unused overlay areas.
+    def lower(su, sv, du, dv):
+        sides = sk.crop((su, sv + 4 + 5, su + 16, sv + 16))       # last 7 rows of the 12-high sides
+        bottom = sk.crop((su + 8, sv, su + 12, sv + 4))
+        sk.paste(sides, (du, dv + 4))
+        sk.paste(bottom, (du + 8, dv))
+        sk.paste(bottom, (du + 4, dv))                            # top: hidden inside the joint
+    lower(40, 16, 40, 32)   # right arm  -> right sleeve area
+    lower(32, 48, 48, 48)   # left arm   -> left sleeve area
+    lower(0, 16, 0, 32)     # right leg  -> right pants area
+    lower(16, 48, 0, 48)    # left leg   -> left pants area
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     sk.save(OUT)
     print("skin written")

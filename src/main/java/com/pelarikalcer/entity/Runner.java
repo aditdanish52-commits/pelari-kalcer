@@ -186,7 +186,7 @@ public class Runner extends PathfinderMob {
             }
             case WIN, LOSE -> {
                 ServerPlayer p = talker();
-                if (p != null && stateTicks > 30) approach(p); else getNavigation().stop();
+                if (p != null && stateTicks > 70) approach(p); else getNavigation().stop();   // catch breath / celebrate first
                 if (pendingKind >= 0 && --pendingDelay <= 0) {
                     int k = pendingKind;
                     pendingKind = -1;

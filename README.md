@@ -8,13 +8,18 @@ Needs only NeoForge 21.1 or later for Minecraft 1.21.1. No other mods.
 
 ![Jogging](docs/screenshots/1-jogging.png)
 
+![Stride](docs/screenshots/0-stride.png)
+*Top: racing stride. Bottom: jogging.*
+
 ## The runner
 
 - He shows up on his own in the **daytime**, in the Overworld, now and then (about every 5 minutes of daylight),
   30 to 50 blocks from a player, on open ground. Only one at a time near you. When night falls he jogs off home
   (he disappears when nobody is close).
-- He jogs from spot to spot with a smooth running cycle, towel held in both hands. Sometimes he stops to
-  stretch, letting the towel hang.
+- He jogs from spot to spot, towel held in both hands. Since 1.1.0 his arms and legs have **elbows and knees**:
+  each knee folds up as the leg swings through and straightens to land, and his bent arms pump from the shoulder.
+  When he races, the stride gets longer and the knees kick higher. Sometimes he stops to stretch, letting the
+  towel hang.
 - If you come close he waves and calls out to you in a speech bubble. Hit him and he complains and runs off.
 - Spawn egg: *Pelari Kalcer Spawn Egg* (creative tab *Spawn Eggs*), or `/pelarikalcer summon`.
 
@@ -23,6 +28,10 @@ Needs only NeoForge 21.1 or later for Minecraft 1.21.1. No other mods.
 While he is around you hear **"Panggil Aku Pelari Kalcer" by Mister Kardus**. It comes from him, so it gets
 louder as he jogs closer and fades away by about 30 blocks. Vanilla music pauses while it plays. It uses the
 *Jukebox/Note Blocks* volume slider.
+
+The joints show in everything he does: a crouched sprint start, wiping his forehead with the towel, a
+double-biceps flex, a palms-up shrug, a wave from the elbow, landing his victory hops on bent knees, and
+bending over with his hands on his knees after he loses.
 
 ## Talking and the race
 

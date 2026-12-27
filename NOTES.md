@@ -7,7 +7,9 @@
 - `data/Gag`: player attachment (butt size, wins, losses, best time, medal worn). Synced to the player and trackers.
 - `data/Lines`: every bubble and dialogue line key, with a gesture per line.
 - `network/PkNet`: Talk (opens the dialogue), Choice (accept/decline), Race (HUD state).
-- Client: `RunnerModel` (PlayerModel + separate towel layer whose ends are aimed at the hands), `RunnerPose`
+- Client: `RunnerModel` (PlayerModel with jointed limbs: 6-high upper halves on the usual limb UVs, 7-high
+  lower halves hinged at elbow/knee whose texture `gen_skin.py` lays into the unused sleeve/trouser overlay areas;
+  1 px overlap and a -0.02 shrink keep the joint closed without flicker. Plus a separate towel layer whose ends are aimed at the hands), `RunnerPose`
   (all poses, blended by `RunnerAnim`), `BokongLayer` + `Jiggle` (on every humanoid), `MedalLayer`,
   `RunnerSong`, `DialogueScreen`, `RaceClient` (HUD and the finish beam).
 
@@ -32,3 +34,5 @@ butt sizes 1 to 5 with jiggle, song with music suppressed.
 
 ## Versions
 - 1.0.0: first release.
+- 1.1.0: elbows and knees; every pose redone with them (run cycle with knee fold, crouched start, new gestures).
+  After a race he stays put for 3.5 s (hands on knees, or celebrating) before walking over.
