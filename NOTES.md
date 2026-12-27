@@ -44,3 +44,6 @@ butt sizes 1 to 5 with jiggle, song with music suppressed.
   tune) plus the mod's own sound effects placed on the action.
 - `tools/video/render.py` cuts the recorded clips (x11grab of the dev client, kept out of git), adds zooms,
   lower thirds, titles and the towel-stripe wipes, and encodes with ffmpeg. Both read from one clip folder (`V`).
+- `tools/video/render_reels.py` makes the vertical 9:16 (1080x1920) Reels/Shorts cut with the same timing and
+  soundtrack (`dist/pelari-kalcer-showcase-reels.mp4`): crop shots follow the subject, dialogue and HUD shots
+  show a 4:3 window over a blurred background, and text keeps clear of the Reels UI zones.
